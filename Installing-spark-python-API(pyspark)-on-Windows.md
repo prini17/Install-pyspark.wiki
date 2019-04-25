@@ -1,5 +1,3 @@
-# Installing spark python API(pyspark) on Windows
-
 - prerequisite
 	1. python 2.7+ or 3.4+
 	2. JDK 8+
